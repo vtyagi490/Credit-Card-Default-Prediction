@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.class
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+.default of credit card clients.xls
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model artifacts and outputs
+models/
+models/tuned/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Notebook export outputs
+*.html
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
